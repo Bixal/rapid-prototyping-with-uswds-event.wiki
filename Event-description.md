@@ -2,7 +2,7 @@
 
 The goal of this material is to empower designers to take ownership of prototyping in the web medium and enable them to better collaborate with developers through the common language of the U.S. Web Design System.
 
-We’ll walk though a case study demonstrating how we prototyped and tested 3 iterations of a complaint screener form for HHS in less than 4 weeks. Then we’ll show you how you can reuse our template to do your own screener prototyping.
+We’ll walk through a case study demonstrating how we prototyped and tested 3 iterations of a complaint screener form for HHS in less than 4 weeks. Then we’ll show you how you can reuse our template to do your own screener prototyping.
 
 Here are some of the topics we’ll cover:
 
