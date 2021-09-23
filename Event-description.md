@@ -1,10 +1,10 @@
-## What you'll learn
+## What you’ll learn
 
 The goal of this material is to empower designers to take ownership of prototyping in the web medium and enable them to better collaborate with developers through the common language of the U.S. Web Design System.
 
-We'll walk though a case study demonstrating how we prototyped and tested 3 iterations of a complaint screener form for HHS in less than 4 weeks. Then we'll show you how you can reuse our template to do your own screener prototyping.
+We’ll walk though a case study demonstrating how we prototyped and tested 3 iterations of a complaint screener form for HHS in less than 4 weeks. Then we’ll show you how you can reuse our template to do your own screener prototyping.
 
-Here are some of the topics we'll cover:
+Here are some of the topics we’ll cover:
 
 - Setting up a repository from a template in GitHub.
 - Publishing your content to the web using GitHub Pages.
@@ -13,8 +13,8 @@ Here are some of the topics we'll cover:
 
 ## What to do *before* the event
 
-These suggestions are all optional, but if you're interested, you may get more out of our time together if you do these things ahead of time:
-- Read a [summary](https://github.com/Bixal/rapid-response-team/wiki/Project-story-%E2%80%94-USWDS-Screener-Prototyping-Tool) of the project we'll be covering.
+These suggestions are all optional, but if you’re interested, you may get more out of our time together if you do these things ahead of time:
+- Read a [summary](https://github.com/Bixal/rapid-response-team/wiki/Project-story-%E2%80%94-USWDS-Screener-Prototyping-Tool) of the project we’ll be covering.
 - Poke around the [live site](https://bixal.github.io/uswds-screener-prototyping-tool/) to see how it works.
 - Read the [readme](https://github.com/Bixal/uswds-screener-prototyping-tool#readme) of the GitHub project.
 - Create a [GitHub account](https://github.com/signup).
