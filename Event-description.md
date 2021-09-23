@@ -14,6 +14,8 @@ Here are some of the topics we’ll cover:
 ## What to do *before* the event
 
 These suggestions are all optional, but if you’re interested, you may get more out of our time together if you do these things ahead of time:
+
+- Review the [event handout](https://bixal.github.io/rapid-prototyping-with-uswds-event/handout/).
 - Read a [summary](https://github.com/Bixal/rapid-response-team/wiki/Project-story-%E2%80%94-USWDS-Screener-Prototyping-Tool) of the project we’ll be covering.
 - Poke around the [live site](https://bixal.github.io/uswds-screener-prototyping-tool/) to see how it works.
 - Read the [readme](https://github.com/Bixal/uswds-screener-prototyping-tool#readme) of the GitHub project.
@@ -22,8 +24,8 @@ These suggestions are all optional, but if you’re interested, you may get more
 
 ## About our team
 
-We help civic tech teams accelerate learning, reduce risk, and improve outcomes by making ideas more tangible more quickly using rapid web prototyping.
+[We](https://github.com/Bixal/rapid-response-team/wiki) help civic tech teams accelerate learning, reduce risk, and improve outcomes by making ideas more tangible more quickly using rapid web prototyping.
 
 ## About Bixal
 
-Bixal is a mission-driven organization determined to improve people’s lives through human-centered strategies and transformative technologies. Our common belief is that everyone has the right to an effective government. Every day, we come to work focused on helping our federal partners deliver a better customer experience to the American public and communities around the world.
+[Bixal](https://www.bixal.com/) is a mission-driven organization determined to improve people’s lives through human-centered strategies and transformative technologies. Our common belief is that everyone has the right to an effective government. Every day, we come to work focused on helping our federal partners deliver a better customer experience to the American public and communities around the world.
