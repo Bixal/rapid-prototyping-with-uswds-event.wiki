@@ -1,4 +1,4 @@
-## Intro Poll Questions
+## Intro poll questions
 
 ### Getting to know each other
 
@@ -19,6 +19,8 @@
     - I've stumbled through it a few times
     - I use it occasionally
     - I'm a master pull request reviewer
+
+## Outro survey questions
 
 ### How did we do?
 
